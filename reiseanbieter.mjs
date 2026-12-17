@@ -1,7 +1,7 @@
 export const providers = Object.freeze([
   {id:'viator',name:'Viator',enabled:true,types:['activities']},
   ...['Booking.com','HolidayCheck','TUI','CHECK24','DERTOUR','BILLA Reisen','Expedia','Agoda','alltours','Restplatzbörse','Urlaubsguru'].map((name,i)=>({id:'pending-'+i,name,enabled:false,types:[]}))
-].map(p=>Object.freeze({...p,types:Object.freeze(p.types)})));
+].filter(p=>p.name!=='Restplatzbörse').map(p=>Object.freeze({...p,types:Object.freeze(p.types)})));
 export function selectProviders(ids,type='all') {
   return providers.filter(p=>p.enabled && ids.includes(p.id) && (type==='all'||p.types.includes(type)));
 }
