@@ -388,6 +388,25 @@ body {
 @media(hover:hover) and (pointer:fine){.hero-category-link:hover{background:#ffffff24;box-shadow:0 0 0 2px #fff9,0 5px 15px #082c3e55;}}
 @media(max-width:720px){.hero-category-links{position:static;pointer-events:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:12px 12px 0;background:#087d90;}.hero-category-link{position:static;width:auto;height:auto;min-height:44px;display:grid;place-items:center;text-align:center;padding:8px 5px;border-radius:9px;background:#ffffffed;color:#092e4b;font-size:12px;font-weight:750;line-height:1.25;}.hero-category-link span{position:static;width:auto;height:auto;overflow:visible;clip-path:none;white-space:normal;}.hero-category-link:last-child{grid-column:1/-1;}.hero-category-link:focus-visible{background:#fff;}}
 @media(prefers-reduced-motion:reduce){.hero-category-link{transition:none;}}
+
+/* ShopSieg-Standard: Viator V6 – einheitliche Interaktion */
+.hero.hero-banner{background:#087d96;}
+.hero-banner-copy{position:relative;background:linear-gradient(180deg,transparent,#087d96),linear-gradient(90deg,#2c8b99 0%,#118a96 10%,#027a8a 25%,#036d7d 50%,#027282 75%,#057e8c 90%,#09808f 100%);}
+.hero-category-link,.hero-banner-copy .button,.category,.nav-cta{transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease,color .18s ease;}
+@media(min-width:721px){
+ .hero-category-link::before{content:"";position:absolute;inset:0;border-radius:inherit;background-image:url('ShopSieg_%20Homepage.png');background-size:985.221675% 392.156863%;background-position:calc(var(--tile-x) / .8985) 93.825503%;background-repeat:no-repeat;opacity:0;pointer-events:none;transition:opacity .18s ease;}
+ .hero-category-link:focus-visible::before{opacity:1;}
+}
+@media(hover:hover) and (pointer:fine){
+ .hero-category-link:hover,.category:hover{transform:scale(1.045);box-shadow:0 6px 16px #087d9625;z-index:2;}
+ .hero-category-link:hover{background:transparent;}
+ .category:hover{position:relative;}
+ .hero-banner-copy .button:hover,.nav-cta:hover{transform:scale(1.045);box-shadow:0 5px 14px #087d9625;position:relative;z-index:2;}
+}
+@media(min-width:721px) and (hover:hover) and (pointer:fine){.hero-category-link:hover::before{opacity:1;}}
+.hero-category-link:focus-visible,.category:focus-visible,.hero-banner-copy .button:focus-visible{outline:2px solid #087d96;outline-offset:3px;}
+@media(max-width:720px){.hero-category-links{background:linear-gradient(180deg,#087d90,#087d96);}.hero-banner-copy{background:#087d96;}.hero-category-link:hover{background:#fff;}}
+@media(prefers-reduced-motion:reduce){.hero-category-link,.hero-category-link::before,.hero-banner-copy .button,.category,.nav-cta{transition:none!important;transform:none!important;}}
 </style></head><body>
 <div class="shell"><header class="topbar"><a class="brand" href="index.html" aria-label="ShopSieg Startseite"><img src="shopsieg-logo.svg" alt=""><span>Shop<span class="teal">Sieg</span></span></a><nav class="navlinks" aria-label="Hauptnavigation"><a href="#start">Startseite</a><a href="#technik">Technik &amp; KI</a><a href="#business">Business &amp; Finanzen</a><a href="#fitness">Fitness, Gesundheit &amp; Supplemente</a><a href="#lifestyle">Lifestyle &amp; Alltag</a><a href="reisen.html">Reisen &amp; Urlaub</a><a href="#werkzeug">Werkzeug, Haus &amp; Garten</a></nav><a class="nav-cta" href="#empfehlungen">Empfehlungen</a></header>
 <main><section id="start" class="hero hero-banner"><div class="hero-banner-visual"><img class="hero-banner-image" src="ShopSieg_%20Homepage.png" alt="ShopSieg – Entdecke Produkte, die zu dir passen. Ausgewählte Empfehlungen, nützliche Tipps und Ratgeber, Trendprodukte und Angebote. Sieben Themenwelten." width="2172" height="724" fetchpriority="high"><nav class="hero-category-links" aria-label="Themenwelten im Titelbild"><a class="hero-category-link" href="#produkte-technik" style="--tile-x:13.33%" aria-label="Technik &amp; KI"><span>Technik &amp; KI</span></a><a class="hero-category-link" href="#produkte-business" style="--tile-x:24.03%" aria-label="Business &amp; Finanzen"><span>Business &amp; Finanzen</span></a><a class="hero-category-link" href="#produkte-fitness" style="--tile-x:34.53%" aria-label="Fitness, Gesundheit &amp; Supplemente"><span>Fitness, Gesundheit &amp; Supplemente</span></a><a class="hero-category-link" href="#produkte-lifestyle" style="--tile-x:45.18%" aria-label="Lifestyle &amp; Alltag"><span>Lifestyle &amp; Alltag</span></a><a class="hero-category-link" href="reisen.html" style="--tile-x:55.76%" aria-label="Reisen &amp; Urlaub"><span>Reisen &amp; Urlaub</span></a><a class="hero-category-link" href="#produkte-werkzeug" style="--tile-x:66.34%" aria-label="Werkzeug"><span>Werkzeug</span></a><a class="hero-category-link" href="#produkte-werkzeug" style="--tile-x:76.94%" aria-label="Haus &amp; Garten"><span>Haus &amp; Garten</span></a></nav></div><div class="hero-banner-copy"><h1>Entdecke Produkte, die zu dir passen.</h1><a class="button" href="#kategorien">Jetzt entdecken <span aria-hidden="true">→</span></a></div></section>
