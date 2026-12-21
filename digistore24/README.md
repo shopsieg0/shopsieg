@@ -1,22 +1,31 @@
 # ShopSieg · Digistore24
 
-Stand 18.12.2026. Nur Entwicklung. Alle 20 Angebote haben einen im Konto bestätigten Link. Es wurden weder Bestellungen noch Zuordnungs- oder Auszahlungstests durchgeführt. Die Kennzahlen sind historische Plattformwerte. Der Cartwert bezieht sich auf den Warenkorb und erlaubt keine Prognose je Websitebesucher.
+Stand 21.12.2026 · Entwicklung im Branch `digistore24-integration`
 
-## Vorschau
+## Prüfung der 20 bestehenden Angebote
 
-Im Projektstamm `digistore24-vorschau.html` lokal öffnen. Die Vorschau enthält echte Werbelinks. Sie verwendet die unveränderten Kategorie-Symbolbilder und CSS-Regeln der Startseite. Die zusätzlichen Kacheln stehen nach den vorhandenen Angeboten. Die Reiseseite bleibt unangetastet. Die Vorschau ist nicht von der Startseite verlinkt. Noindex ist kein Zugriffsschutz.
+[Prüfbericht mit Kaufwegen und Bildrechten](Pruefung_20.md) · [Produktliste als CSV](ShopSieg_20.csv) · [Produktdaten als JSON](products.json)
 
-## Erweiterung
+Alle 20 Partnerschaften sind im Konto genehmigt. Bei 16 Angeboten erschien die persönliche Kennung im Bestellformular. Bei Coachy und Kreativ.Management war sie bis zur Registrierung nachvollziehbar. **Pilates&Friends und das WordPress-E-Book zeigten im geprüften Bestellformular keine Kennung.** Beide Fälle sind beim Anbieter angefragt. Keine Testbestellungen. Kein Nachweis einer Auszahlung.
 
-1. Einen Datensatz in `products.json` ergänzen. Angebots-ID und Ziel-ID können verschieden sein. Den vollständigen persönlichen Link aus dem Konto kopieren. Das Fragment bei direkten Links muss erhalten bleiben.
-2. Aktuelle EUR-Werte, deutschsprachiges Ziel, Zahlungsmodell, Partnerstatus, Kennzeichnung und Bildrechte prüfen. Provisionswerte und Endkundenpreise getrennt halten.
-3. Im Projektstamm `python3 digistore24/build.py` ausführen. Das Skript erzeugt die CSV und die separate Vorschau aus dem aktuellen HTML. Es überschreibt weder die Startseite noch die Reiseseite. Kontrolliert werden Pflichtfelder, IDs, Linkform, Duplikate, 5 % Conversion und 1 EUR pro Cartbesucher. Unterhalb der Schwellen bricht der Lauf ab. Keine automatische Löschung, Aktivierung oder Veröffentlichung.
-4. Mobil und am Desktop vergleichen. Vor einer Veröffentlichung Affiliate-Zuordnung, Zielseiten, Cookie- und Datenschutzhinweise, Bildfreigaben und Zugänglichkeit prüfen. Keine echten Käufe zum Testen. Kein automatischer Merge.
+Die sieben nachgeprüften Angebote stehen am Anfang des Prüfberichts. Bei Digital Lettering liegen die passende Kursgrafik und die bestätigte Kennung vor. Die Provisionsangabe für Iron Lake Bavaria folgt dem persönlichen Partnerkonto. Für E-Gitarre gilt der zweijährige PLUS-Zugang. KNX wurde ohne abgelaufenen Rabatt kontrolliert. Der Partnerstatus von Maty wurde im Konto bestätigt.
 
-## Medien
+## Weitere Produkte
 
-Nur das private Paket enthält sieben Originaldateien. Im lokalen Paket mit `python3 digistore24/build.py --originals` erneut erzeugen. Das Skript verifiziert die Dateiprüfsummen und verknüpft die Motive mit dem jeweiligen Partnerlink. Die Partnerfreigaben beziehen sich auf die Bewerbung des einzelnen Angebots. Die Weitergabe als öffentliches Bildarchiv ist nicht abgesichert. Originaldateien, fremde Gesichter und Inhalte anderer Kurse nicht ungeprüft übernehmen. Die übrigen Produkte verwenden die vorhandenen Symbolbilder. Partnerquellen und offene Fragen stehen in der CSV und im JSON.
+[Priorisierung und Prüfhinweise](Kandidaten_30.md) · [30 Kandidaten als CSV](Kandidaten_30.csv)
 
-## Offene Prüfungen
+Die Kandidaten sind eine separate Recherche. Sie werden weder als aktive Partnerprodukte geführt noch in die Vorschau geladen.
 
-Iron Lake nennt im Text 30 % und im Datenfeld 40 %. Coachy zeigte eine englische Seite. Bei E-Gitarre, WordPress und KNX die Angebotsvariante oder Preisaktualität prüfen. Keine deutschen Kassenzuschüsse für Österreich versprechen. Bei Maty hat Digistore24 den Link trotz angekündigter persönlicher Prüfung sofort ausgegeben. Kein API-Schlüssel, Importdienst oder automatischer Versand eingerichtet. Live-Abruf und Nutzungsrechte sind vor einer späteren Synchronisierung zu verifizieren.
+## Daten und Medien
+
+- `offerId` benennt das Angebot auf dem Marktplatz, `productId` die Variante im Partnerkonto. `status` beschreibt die Partnerschaft. Die Zuordnung im Kaufweg steht separat unter `verification`. Nur bei `attributionStage = checkout` wurde die Kennung im Bestellformular gesehen. `publish` bleibt für alle 20 Datensätze auf `false`.
+- Die Prüfungen vom 21.12. betreffen Partnerschaft, Provision, Link, Produkt, Preisbeobachtung und Bildstand. Historische Marktplatzwerte der 20 Bestandsangebote bleiben mit ihrem ursprünglichen Datum gekennzeichnet. Die Anzeige im Marktplatz und der tatsächlich beobachtete Tarif können abweichen. Ein aktueller Endkundenpreis wird nicht automatisch ausgespielt.
+- Sieben Originale sind ausschließlich im privaten Paket hinterlegt. Grafiken der Produktseite von Fontilo Plus wurden zusätzlich schriftlich für die angefragte Bewerbung freigegeben. Bei zwölf weiteren Angeboten stehen ein bestimmtes Motiv oder seine Nutzungsbedingungen aus. Keine privaten Originale oder E-Mails in das Repository übernehmen.
+
+## Lokale Prüfung
+
+Im Projektstamm `python3 digistore24/build.py` ausführen. Das Skript kontrolliert Pflichtfelder, Linkstruktur, Übereinstimmung der Weiterleitungs-ID, Prüfstatus, Duplikate und die bisherigen Mindestwerte von 5 % Warenkorb-Conversion und 1 € je Warenkorb-Besucher. Es erzeugt die CSV und die separate `digistore24-vorschau.html`. Die Prüfung arbeitet offline. Sie ersetzt keinen erneuten Test über die Kaufbuttons der Anbieter.
+
+Die Entwicklungsvorschau enthält echte Partnerlinks einschließlich offener Fälle. Vor einem Kauf abbrechen. Die Vorschau gehört nicht in eine Veröffentlichung. Für eine private Kopie mit den sieben Originalen im Ordner `original/` dient `python3 digistore24/build.py --originals`. Dieser Modus prüft zusätzlich die gespeicherten SHA-256-Werte. Die generierte private HTML-Datei und die Originalbilder lokal behalten.
+
+Die Startseite, das Design, Amazon und Viator bleiben unverändert. Es gibt keinen automatischen Merge und keine automatische Freigabe.

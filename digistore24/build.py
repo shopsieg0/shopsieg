@@ -23,13 +23,19 @@ for p in products:
     check(p['locale']=='de' and p['currency']=='EUR' and p['cartConversionPct']>=5 and p['eurPerCart']>=1,k)
     check(0<=p['refundPct']<=100 and 0<p['commissionPct']<=100 and p['publish'] is False,k)
     check(p['image']==cat+'.jpg' and p['rights'] and p['checkedOn'],k)
+    v=p['verification']
+    check(v['partnerStatus']=='Genehmigt' and v['accountLinkMatches'] and p['productId'].isdigit(),k)
+    stage=v['attributionStage']
+    check(stage in ('none','checkout','registration'),k)
+    check(v['checkoutAffiliateId']==('shopsieg0c945' if stage=='checkout' else None),k)
+    check(v['registrationLinkAffiliateId']==('shopsieg0c945' if stage=='registration' else None),k)
     url=p['affiliateUrl']
     check(p['status']=='aktiv' and url not in links,k)
     links.add(url)
     u=urlsplit(url)
     sales=urlsplit(p['salesUrl'])
     check(u.scheme=='https' and not u.username and not u.query and (
-        (u.netloc=='www.digistore24.com' and re.fullmatch('/redir/[0-9]+/shopsieg0c945/',u.path) and not u.fragment)
+        (u.netloc=='www.digistore24.com' and u.path=='/redir/'+p['productId']+'/shopsieg0c945/' and not u.fragment)
         or (u.netloc==sales.netloc and u.path.rstrip('/')==sales.path.rstrip('/') and u.fragment=='aff=shopsieg0c945')),k)
     if p.get('privateAsset') and args.originals:
         asset=p['privateAsset']
@@ -58,11 +64,16 @@ for cat in dict.fromkeys(p['categoryId'] for p in products):
 html=html.replace('</head>','<meta name="robots" content="noindex,nofollow"></head>',1)
 html=html.replace('<main>', '<main><p>Entwicklungsvorschau · Werbung · Persönliche Provisionslinks</p>',1)
 out=root/('digistore24-privat.html' if args.originals else 'digistore24-vorschau.html')
-out.write_text(html,encoding='utf8')
-fields={'offerId':'ID','name':'Produkt','category':'Kategorie','description':'Beschreibung','commissionPct':'Provision %','cartConversionPct':'Cart %','eurPerCart':'EUR je Cart','refundPct':'Storno %','netPerSaleEur':'Netto je Verkauf EUR','status':'Status','affiliateUrl':'Persönlicher Provisionslink','rights':'Bildstatus','rightsNotes':'Nutzungsregeln','partnerUrl':'Partnerseite','salesUrl':'Verkaufsseite','marketplaceUrl':'Marktplatz','billing':'Modell','conditions':'Bedingungen','releaseNote':'Prüfpunkt','checkedOn':'Stand'}
+out.write_text(html.rstrip('\n')+'\n\n',encoding='utf8')
+fields={'offerId':'ID','name':'Produkt','category':'Kategorie','description':'Beschreibung','commissionPct':'Provision %','cartConversionPct':'Cart %','eurPerCart':'EUR je Cart','refundPct':'Storno %','netPerSaleEur':'Netto je Verkauf EUR','status':'Status','affiliateUrl':'Persönlicher Provisionslink','rights':'Bildstatus','rightsNotes':'Nutzungsregeln','partnerUrl':'Partnerseite','salesUrl':'Verkaufsseite','marketplaceUrl':'Marktplatz','billing':'Modell','conditions':'Bedingungen','releaseNote':'Prüfpunkt','checkedOn':'Letzte Prüfung','productId':'Produkt-ID im Konto','accountProduct':'Bestätigte Variante',
+    'salesPageObservation':'Preisbeobachtung, kein Livepreis','marketplaceMetricsOn':'Historische Marktplatzwerte vom',
+    'assetStatus':'Dateiprüfung','requestedOn':'Angefragt am'}
+extra={'partnerStatus':'Partnerschaft','destination':'Zielseite ohne Tracking','evidence':'Kennung',
+       'path':'Beobachteter Kaufweg','presentInMainIndex':'Im geprüften main-Index'}
 with (here/'ShopSieg_20.csv').open('w',encoding='utf-8-sig',newline='') as f:
     w=csv.writer(f,delimiter=';')
-    w.writerow([*fields.values(),'Bild im privaten Paket','Medienquellen'])
+    w.writerow([*fields.values(),*extra.values(),'Anfragethemen','Bild im privaten Paket','Medienquellen'])
     for p in products:
-        w.writerow([str(p[k]).replace('.',',') if isinstance(p[k],float) else p[k] for k in fields]+[p.get('privateAsset',{}).get('file',''),' | '.join(p['mediaSources'])])
+        w.writerow([str(p[k]).replace('.',',') if isinstance(p[k],float) else p[k] for k in fields]
+            +[p['verification'][k] for k in extra]+[', '.join(p['requestedTopics']),p.get('privateAsset',{}).get('file',''),' | '.join(p['mediaSources'])])
 print(out.name,len(products),len(links))
