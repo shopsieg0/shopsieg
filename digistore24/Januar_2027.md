@@ -79,7 +79,7 @@ Neun Antworten aus dem ShopSieg-Postfach ausgewertet. Diese Ergänzungen haben V
 
 - Pilates&Friends bestätigt die Kennung bei eigenem Browsertest. Frühere Abweichung bei ShopSieg bleibt zu prüfen.
 - Coachy bestätigt die Verknüpfung nach Testregistrierung. Neue Banner für das neue Jahr angekündigt. Englischsprachigen Einstieg beachten.
-- Kreativ.Management hat die Frage intern weitergeleitet. Spätere Zuordnung und Bilder offen.
+- Kreativ.Management · Nachtrag 28.12.2026. Registrierungskennung wird laut Anbieter bei späterer Buchung über die Paketseite auch im Jahrestarif weitergegeben. Partnergebundene Gutscheine bei Registrierung können die Kennung ersetzen. 28.12.2026 · Nur direkte Werbung für Kreativ.Management auf shopsieg.at mit gekennzeichnetem Affiliate-Link. Lokal speichern und proportional verkleinern erlaubt. Keine sonstige Bearbeitung oder Weitergabe. Gut lesbar Bild: Kreativ.Management am Bild oder im Bildnachweis. Kostenlos, nicht exklusiv, nicht übertragbar, räumlich unbegrenzt, nur bei aktiver Partnerschaft. Bei Widerruf per E-Mail binnen 14 Tagen entfernen. Keine Social-Media-Freigabe.
 - WordPress-E-Book bis zum Abschluss des Relaunchs auf Anbieterwunsch sperren. Keine Werbung und keine Ersatzlinks.
 - Smartest Home erlaubt die mitgesendeten Bilder für KNX, HomeServer und X1. Nur eindeutig zugeordnete Dateien verwenden. Iron Lake erlaubt die zugesandten Motive. Keine zeitliche Begrenzung für die zehn Seen laut Anbieter.
 - Generator Plus darf Grafiken von [Fontilo Plus](https://fontilo.com/de/plus) nutzen. E-Gitarre darf neutrale Partnergrafiken lokal zur Kurswerbung nutzen. Kein spezielles Zweijahresbanner. Quellenhinweis noch abstimmen.
@@ -210,8 +210,8 @@ Produkttext · Fitnesstrainer C-Lizenz – Einstieg in die Fitnesstrainer-Ausbil
 ### ID 27356
 
 **11. Kreativ.Management** · Bestand · [Verkaufsziel](https://kreativ.management/) abgerufen  
-Prüfhinweis aus dem Bestand · Plus jährlich im Partnerkonto. Die spätere Zuordnung zu einem zahlenden Kunden bleibt offen.  
-Linkprüfung 21.12. · Nur bis zur Registrierung · Bildstatus vor Mailabgleich · Keine Bildfreigabe belegt  
+Prüfhinweis aus dem Bestand · Registrierungskennung wird laut Anbieter bei späterer Buchung über die Paketseite auch im Jahrestarif weitergegeben. Partnergebundene Gutscheine bei Registrierung können die Kennung ersetzen.  
+Linkprüfung 21.12. · Nur bis zur Registrierung · Bildstatus 28.12. · Freigabe nur für gelieferte Grafiken auf shopsieg.at  
 Alternative · Fotostudio CRM  
 Suche · CRM Fotografen Auftragsverwaltung / Kreativ.Management Erfahrungen / Kreativ.Management Preis  
 Produkttext · Verwalte Anfragen und Kundenprojekte für dein Fotogeschäft an einem Ort. So kannst du für jedes Shooting nachvollziehen, welche Schritte noch anstehen. Spiele einen Auftrag von der Anfrage bis zur Rechnung durch.  
