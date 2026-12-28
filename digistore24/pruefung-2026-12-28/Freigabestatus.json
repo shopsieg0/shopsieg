@@ -1,0 +1,210 @@
+[
+  {
+    "offerId": "3663",
+    "productIdEvidence": "23599",
+    "publish": false,
+    "review": "Klärung",
+    "reason": "Abo 23599, Tarif 955542. Anbieter sah die Kennung, eigener früherer Checkout zeigte [ none ]. Über dasselbe Gerät und denselben Kaufweg erneut prüfen.",
+    "imageAvailable": true
+  },
+  {
+    "offerId": "17119",
+    "productIdEvidence": "288552",
+    "publish": false,
+    "review": "Klärung",
+    "reason": "Anbieter bestätigt Übernahme beim Testkonto. Registrierung belegt, Übergang zur bezahlten Bestellung nicht selbst beobachtet.",
+    "imageAvailable": false
+  },
+  {
+    "offerId": "15707",
+    "productIdEvidence": "98201",
+    "publish": false,
+    "review": "Vorbereitet",
+    "reason": "Live-Status und Kaufweg prüfen.",
+    "imageAvailable": true
+  },
+  {
+    "offerId": "39172",
+    "productIdEvidence": "372710",
+    "publish": false,
+    "review": "Vorbereitet",
+    "reason": "Live-Status und Kaufweg prüfen.",
+    "imageAvailable": true
+  },
+  {
+    "offerId": "35194",
+    "productIdEvidence": "394187",
+    "publish": false,
+    "review": "Klärung",
+    "reason": "Nur zweijähriger PLUS-Zugang. Frühere Kennung über Kaufbutton, nicht bei separatem Formular. Neutrales Kursmotiv fehlt.",
+    "imageAvailable": false
+  },
+  {
+    "offerId": "19947",
+    "productIdEvidence": "152971 / 220023 / 220029",
+    "publish": false,
+    "review": "Klärung",
+    "reason": "9 Monate 87 €, 12 Monate 97 €, Flatrate 197 €. Tarif vor Partnerschaft festlegen. Persönlicher Link fehlt.",
+    "imageAvailable": false
+  },
+  {
+    "offerId": "34819",
+    "productIdEvidence": "536805",
+    "publish": false,
+    "review": "Klärung",
+    "reason": "Jahresabo. Früher über Kaufbutton mit Kennung, separat ohne. Motiv offen.",
+    "imageAvailable": false
+  },
+  {
+    "offerId": "31653",
+    "productIdEvidence": "273107",
+    "publish": false,
+    "review": "Vorbereitet",
+    "reason": "Live-Status und Kaufweg prüfen.",
+    "imageAvailable": true
+  },
+  {
+    "offerId": "42433",
+    "productIdEvidence": "354191",
+    "publish": false,
+    "review": "Klärung",
+    "reason": "Live-Status und Kaufweg prüfen. Originalmotiv fehlt.",
+    "imageAvailable": false
+  },
+  {
+    "offerId": "53875",
+    "productIdEvidence": "offen",
+    "publish": false,
+    "review": "Klärung",
+    "reason": "KAF-eigener Warenkorb. 25983355 ist keine belegte Digistore-ID. Dezemberpreis 79 € nicht übernehmen. Persönlicher Link fehlt.",
+    "imageAvailable": false
+  },
+  {
+    "offerId": "27356",
+    "productIdEvidence": "498058",
+    "publish": false,
+    "review": "Klärung",
+    "reason": "Jahrespaket laut Anbieter zugeordnet, außer bei fremdem Partnergutschein. Dateien im externen ZIP noch ausständig.",
+    "imageAvailable": false
+  },
+  {
+    "offerId": "33041",
+    "productIdEvidence": "282515",
+    "publish": false,
+    "review": "Vorbereitet",
+    "reason": "Live-Status und Kaufweg prüfen.",
+    "imageAvailable": true
+  },
+  {
+    "offerId": "16133",
+    "productIdEvidence": "81713",
+    "publish": false,
+    "review": "Klärung",
+    "reason": "Einzelkurs 99 €. Paket mit zusätzlichem Produkt 220029 getrennt behandeln. Persönlicher Link fehlt.",
+    "imageAvailable": false
+  },
+  {
+    "offerId": "52082",
+    "productIdEvidence": "564188",
+    "publish": false,
+    "review": "Klärung",
+    "reason": "297 € im Formular. 25 % auch auf Partnerseite genannt. Werbemittel erst nach Freischaltung. Persönlicher Link fehlt.",
+    "imageAvailable": false
+  },
+  {
+    "offerId": "52162",
+    "productIdEvidence": "303866",
+    "publish": false,
+    "review": "Vorbereitet",
+    "reason": "Live-Status und Kaufweg prüfen.",
+    "imageAvailable": true
+  },
+  {
+    "offerId": "52161",
+    "productIdEvidence": "320544",
+    "publish": false,
+    "review": "Vorbereitet",
+    "reason": "Live-Status und Kaufweg prüfen.",
+    "imageAvailable": true
+  },
+  {
+    "offerId": "40296",
+    "productIdEvidence": "295701",
+    "publish": false,
+    "review": "Vorbereitet",
+    "reason": "Live-Status und Kaufweg prüfen.",
+    "imageAvailable": true
+  },
+  {
+    "offerId": "26133",
+    "productIdEvidence": "offen",
+    "publish": false,
+    "review": "Klärung",
+    "reason": "Kein eindeutiges Bestellziel im ausgelesenen Kursangebot. Keine fremden Kursbilder verwenden. Persönlicher Link fehlt.",
+    "imageAvailable": false
+  },
+  {
+    "offerId": "22119",
+    "productIdEvidence": "191879",
+    "publish": false,
+    "review": "Vorbereitet",
+    "reason": "Live-Status und Kaufweg prüfen.",
+    "imageAvailable": true
+  },
+  {
+    "offerId": "28649",
+    "productIdEvidence": "267322",
+    "publish": false,
+    "review": "Klärung",
+    "reason": "HTTPS-Verkaufsseite erreichbar. Dort 99 € Aktionspreis, kein Jännerpreis belegt. Persönlicher Link fehlt.",
+    "imageAvailable": false
+  },
+  {
+    "offerId": "42616",
+    "productIdEvidence": "476026",
+    "publish": false,
+    "review": "Vorbereitet",
+    "reason": "Live-Status und Kaufweg prüfen.",
+    "imageAvailable": true
+  },
+  {
+    "offerId": "39914",
+    "productIdEvidence": "439451",
+    "publish": false,
+    "review": "Klärung",
+    "reason": "Live-Status und Kaufweg prüfen. Originalmotiv fehlt.",
+    "imageAvailable": false
+  },
+  {
+    "offerId": "38255",
+    "productIdEvidence": "413659",
+    "publish": false,
+    "review": "Klärung",
+    "reason": "Live-Status und Kaufweg prüfen. Originalmotiv fehlt.",
+    "imageAvailable": false
+  },
+  {
+    "offerId": "50487",
+    "productIdEvidence": "581795",
+    "publish": false,
+    "review": "Klärung",
+    "reason": "Produkt 581795 im früheren Checkout. /out/madeira-bildband-ds24 aktuell nicht auflösbar. Nur digitales Buch.",
+    "imageAvailable": true
+  },
+  {
+    "offerId": "49804",
+    "productIdEvidence": "478653",
+    "publish": false,
+    "review": "Klärung",
+    "reason": "Live-Status und Kaufweg prüfen. Originalmotiv fehlt.",
+    "imageAvailable": false
+  },
+  {
+    "offerId": "8651",
+    "productIdEvidence": "47529",
+    "publish": false,
+    "review": "Werbepause",
+    "reason": "Werbepause auf Anbieterwunsch. Konto 47529, öffentliche Vorlage 47523. Keine Ersetzung vor schriftlicher Klärung.",
+    "imageAvailable": false
+  }
+]
