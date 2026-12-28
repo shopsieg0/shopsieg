@@ -1,0 +1,250 @@
+{
+  "campaign": "ShopSieg Amazon – 04.–10. Januar 2027",
+  "timezone": "Europe/Vienna",
+  "posting_times_proposed": {
+    "facebook": "18:00",
+    "instagram": "18:30",
+    "pinterest": "19:00",
+    "tiktok": "19:30"
+  },
+  "notes": [
+    "Keine Preis- oder Rabattbehauptungen, keine Produkttest-Behauptungen.",
+    "Alle Links führen zunächst zur bestehenden Homepage; keine ungeprüften Social-Tracking-IDs.",
+    "Werbekennzeichnung im ersten sichtbaren Text und auf Medien; Plattformkennzeichnung ergänzen, soweit erforderlich.",
+    "Vor Veröffentlichung Bildrechte, Link im Profil, Plattformfreigaben und Darstellung prüfen. Keine fremden Markenlogos oder Produktfotos in eigenen Grafiken.",
+    "Zeiten sind redaktionelle Vorschläge, keine aktivierten Termine."
+  ],
+  "posts": [
+    {
+      "date": "04.01.2027",
+      "category": "Fitness",
+      "product": "Garmin Forerunner 55",
+      "hook": "Laufen als neue Gewohnheit",
+      "visual": "Laufschuhe, Kalender, Strecke",
+      "facebook": "Werbung | Laufen als neue Gewohnheit\nPlane zwei kurze Laufeinheiten pro Woche. Eine Laufuhr kann dir helfen, deine Einheiten im Blick zu behalten.\nUnsere Auswahl: Garmin Forerunner 55. Mehr auf https://shopsieg.at/",
+      "instagram": "Werbung | Laufen als neue Gewohnheit\nPlane zwei kurze Laufeinheiten pro Woche. Eine Laufuhr kann dir helfen, deine Einheiten im Blick zu behalten.\nGarmin Forerunner 55 entdecken – Link im Profil zu shopsieg.at.\n#ShopSieg #Fitness #Alltagstipps",
+      "pinterest": {
+        "title": "Werbung – Laufen als neue Gewohnheit",
+        "description": "Plane zwei kurze Laufeinheiten pro Woche. Eine Laufuhr kann dir helfen, deine Einheiten im Blick zu behalten. Entdecke Garmin Forerunner 55 in der ShopSieg-Auswahl.",
+        "destination": "https://shopsieg.at/"
+      },
+      "tiktok": {
+        "caption": "Werbung | Laufen als neue Gewohnheit. Mehr auf shopsieg.at (Profil-Link, sofern verfügbar). #ShopSieg #Fitness",
+        "script": [
+          {
+            "seconds": "0–3",
+            "text": "Laufen als neue Gewohnheit"
+          },
+          {
+            "seconds": "3–10",
+            "text": "Plane zwei kurze Laufeinheiten pro Woche. Eine Laufuhr kann dir helfen, deine Einheiten im Blick zu behalten."
+          },
+          {
+            "seconds": "10–15",
+            "text": "Garmin Forerunner 55 entdecken – shopsieg.at"
+          }
+        ],
+        "visual": "Eigene grafische Karten, keine fremden Produktfotos"
+      },
+      "status": "Entwurf – nicht veröffentlicht"
+    },
+    {
+      "date": "05.01.2027",
+      "category": "Küche",
+      "product": "Philips Airfryer 2000",
+      "hook": "Einfacher kochen",
+      "visual": "Gemüse, Schneidebrett, Schüssel",
+      "facebook": "Werbung | Einfacher kochen\nPlane drei unkomplizierte Gerichte für die Woche. Vergleiche bei einer Heißluftfritteuse Garraum, Reinigung und Platzbedarf.\nUnsere Auswahl: Philips Airfryer 2000. Mehr auf https://shopsieg.at/",
+      "instagram": "Werbung | Einfacher kochen\nPlane drei unkomplizierte Gerichte für die Woche. Vergleiche bei einer Heißluftfritteuse Garraum, Reinigung und Platzbedarf.\nPhilips Airfryer 2000 entdecken – Link im Profil zu shopsieg.at.\n#ShopSieg #Küche #Alltagstipps",
+      "pinterest": {
+        "title": "Werbung – Einfacher kochen",
+        "description": "Plane drei unkomplizierte Gerichte für die Woche. Vergleiche bei einer Heißluftfritteuse Garraum, Reinigung und Platzbedarf. Entdecke Philips Airfryer 2000 in der ShopSieg-Auswahl.",
+        "destination": "https://shopsieg.at/"
+      },
+      "tiktok": {
+        "caption": "Werbung | Einfacher kochen. Mehr auf shopsieg.at (Profil-Link, sofern verfügbar). #ShopSieg #Küche",
+        "script": [
+          {
+            "seconds": "0–3",
+            "text": "Einfacher kochen"
+          },
+          {
+            "seconds": "3–10",
+            "text": "Plane drei unkomplizierte Gerichte für die Woche. Vergleiche bei einer Heißluftfritteuse Garraum, Reinigung und Platzbedarf."
+          },
+          {
+            "seconds": "10–15",
+            "text": "Philips Airfryer 2000 entdecken – shopsieg.at"
+          }
+        ],
+        "visual": "Eigene grafische Karten, keine fremden Produktfotos"
+      },
+      "status": "Entwurf – nicht veröffentlicht"
+    },
+    {
+      "date": "06.01.2027",
+      "category": "Homeoffice",
+      "product": "Logitech MX Master 3S",
+      "hook": "Arbeitsplatz neu organisieren",
+      "visual": "Schreibtisch, Notizbuch, abstraktes Maus-Symbol",
+      "facebook": "Werbung | Arbeitsplatz neu organisieren\nOrdne deinen Arbeitsplatz und prüfe, ob eine Maus mit passender Form und Bedienung deinen Alltag erleichtert.\nUnsere Auswahl: Logitech MX Master 3S. Mehr auf https://shopsieg.at/",
+      "instagram": "Werbung | Arbeitsplatz neu organisieren\nOrdne deinen Arbeitsplatz und prüfe, ob eine Maus mit passender Form und Bedienung deinen Alltag erleichtert.\nLogitech MX Master 3S entdecken – Link im Profil zu shopsieg.at.\n#ShopSieg #Homeoffice #Alltagstipps",
+      "pinterest": {
+        "title": "Werbung – Arbeitsplatz neu organisieren",
+        "description": "Ordne deinen Arbeitsplatz und prüfe, ob eine Maus mit passender Form und Bedienung deinen Alltag erleichtert. Entdecke Logitech MX Master 3S in der ShopSieg-Auswahl.",
+        "destination": "https://shopsieg.at/"
+      },
+      "tiktok": {
+        "caption": "Werbung | Arbeitsplatz neu organisieren. Mehr auf shopsieg.at (Profil-Link, sofern verfügbar). #ShopSieg #Homeoffice",
+        "script": [
+          {
+            "seconds": "0–3",
+            "text": "Arbeitsplatz neu organisieren"
+          },
+          {
+            "seconds": "3–10",
+            "text": "Ordne deinen Arbeitsplatz und prüfe, ob eine Maus mit passender Form und Bedienung deinen Alltag erleichtert."
+          },
+          {
+            "seconds": "10–15",
+            "text": "Logitech MX Master 3S entdecken – shopsieg.at"
+          }
+        ],
+        "visual": "Eigene grafische Karten, keine fremden Produktfotos"
+      },
+      "status": "Entwurf – nicht veröffentlicht"
+    },
+    {
+      "date": "07.01.2027",
+      "category": "Haushalt",
+      "product": "Kärcher WV 2",
+      "hook": "Fensterputz vorbereiten",
+      "visual": "Fenster, Wassertröpfchen, Tuch",
+      "facebook": "Werbung | Fensterputz vorbereiten\nMit einem festen Ablauf und passenden Hilfsmitteln lässt sich die Fensterreinigung besser organisieren. Achte beim Vergleich auf Gewicht und Zubehör.\nUnsere Auswahl: Kärcher WV 2. Mehr auf https://shopsieg.at/",
+      "instagram": "Werbung | Fensterputz vorbereiten\nMit einem festen Ablauf und passenden Hilfsmitteln lässt sich die Fensterreinigung besser organisieren. Achte beim Vergleich auf Gewicht und Zubehör.\nKärcher WV 2 entdecken – Link im Profil zu shopsieg.at.\n#ShopSieg #Haushalt #Alltagstipps",
+      "pinterest": {
+        "title": "Werbung – Fensterputz vorbereiten",
+        "description": "Mit einem festen Ablauf und passenden Hilfsmitteln lässt sich die Fensterreinigung besser organisieren. Achte beim Vergleich auf Gewicht und Zubehör. Entdecke Kärcher WV 2 in der ShopSieg-Auswahl.",
+        "destination": "https://shopsieg.at/"
+      },
+      "tiktok": {
+        "caption": "Werbung | Fensterputz vorbereiten. Mehr auf shopsieg.at (Profil-Link, sofern verfügbar). #ShopSieg #Haushalt",
+        "script": [
+          {
+            "seconds": "0–3",
+            "text": "Fensterputz vorbereiten"
+          },
+          {
+            "seconds": "3–10",
+            "text": "Mit einem festen Ablauf und passenden Hilfsmitteln lässt sich die Fensterreinigung besser organisieren. Achte beim Vergleich auf Gewicht und Zubehör."
+          },
+          {
+            "seconds": "10–15",
+            "text": "Kärcher WV 2 entdecken – shopsieg.at"
+          }
+        ],
+        "visual": "Eigene grafische Karten, keine fremden Produktfotos"
+      },
+      "status": "Entwurf – nicht veröffentlicht"
+    },
+    {
+      "date": "08.01.2027",
+      "category": "Fitness",
+      "product": "BLACKROLL Standard",
+      "hook": "Bewegungspause einplanen",
+      "visual": "Matte, neutrales Rollensymbol",
+      "facebook": "Werbung | Bewegungspause einplanen\nPlane kurze Bewegungspausen ein. Eine Faszienrolle kann eine Ergänzung sein; nutze sie sanft und nach Anleitung.\nUnsere Auswahl: BLACKROLL Standard. Mehr auf https://shopsieg.at/",
+      "instagram": "Werbung | Bewegungspause einplanen\nPlane kurze Bewegungspausen ein. Eine Faszienrolle kann eine Ergänzung sein; nutze sie sanft und nach Anleitung.\nBLACKROLL Standard entdecken – Link im Profil zu shopsieg.at.\n#ShopSieg #Fitness #Alltagstipps",
+      "pinterest": {
+        "title": "Werbung – Bewegungspause einplanen",
+        "description": "Plane kurze Bewegungspausen ein. Eine Faszienrolle kann eine Ergänzung sein; nutze sie sanft und nach Anleitung. Entdecke BLACKROLL Standard in der ShopSieg-Auswahl.",
+        "destination": "https://shopsieg.at/"
+      },
+      "tiktok": {
+        "caption": "Werbung | Bewegungspause einplanen. Mehr auf shopsieg.at (Profil-Link, sofern verfügbar). #ShopSieg #Fitness",
+        "script": [
+          {
+            "seconds": "0–3",
+            "text": "Bewegungspause einplanen"
+          },
+          {
+            "seconds": "3–10",
+            "text": "Plane kurze Bewegungspausen ein. Eine Faszienrolle kann eine Ergänzung sein; nutze sie sanft und nach Anleitung."
+          },
+          {
+            "seconds": "10–15",
+            "text": "BLACKROLL Standard entdecken – shopsieg.at"
+          }
+        ],
+        "visual": "Eigene grafische Karten, keine fremden Produktfotos"
+      },
+      "status": "Entwurf – nicht veröffentlicht"
+    },
+    {
+      "date": "09.01.2027",
+      "category": "Technik",
+      "product": "Anker Nano Powerbank",
+      "hook": "Unterwegs geladen bleiben",
+      "visual": "Rucksack, Kabel, Batteriesymbol",
+      "facebook": "Werbung | Unterwegs geladen bleiben\nPrüfe vor dem Kauf einer Powerbank Anschlüsse, Kapazität und Ladeleistung passend zu deinem Gerät.\nUnsere Auswahl: Anker Nano Powerbank. Mehr auf https://shopsieg.at/",
+      "instagram": "Werbung | Unterwegs geladen bleiben\nPrüfe vor dem Kauf einer Powerbank Anschlüsse, Kapazität und Ladeleistung passend zu deinem Gerät.\nAnker Nano Powerbank entdecken – Link im Profil zu shopsieg.at.\n#ShopSieg #Technik #Alltagstipps",
+      "pinterest": {
+        "title": "Werbung – Unterwegs geladen bleiben",
+        "description": "Prüfe vor dem Kauf einer Powerbank Anschlüsse, Kapazität und Ladeleistung passend zu deinem Gerät. Entdecke Anker Nano Powerbank in der ShopSieg-Auswahl.",
+        "destination": "https://shopsieg.at/"
+      },
+      "tiktok": {
+        "caption": "Werbung | Unterwegs geladen bleiben. Mehr auf shopsieg.at (Profil-Link, sofern verfügbar). #ShopSieg #Technik",
+        "script": [
+          {
+            "seconds": "0–3",
+            "text": "Unterwegs geladen bleiben"
+          },
+          {
+            "seconds": "3–10",
+            "text": "Prüfe vor dem Kauf einer Powerbank Anschlüsse, Kapazität und Ladeleistung passend zu deinem Gerät."
+          },
+          {
+            "seconds": "10–15",
+            "text": "Anker Nano Powerbank entdecken – shopsieg.at"
+          }
+        ],
+        "visual": "Eigene grafische Karten, keine fremden Produktfotos"
+      },
+      "status": "Entwurf – nicht veröffentlicht"
+    },
+    {
+      "date": "10.01.2027",
+      "category": "Küche",
+      "product": "COSORI Airfryer",
+      "hook": "Sonntag: Wochenküche planen",
+      "visual": "Gemüse, Wochenplan, Kochutensilien",
+      "facebook": "Werbung | Sonntag: Wochenküche planen\nWähle zwei Gerichte für die kommende Woche. Vergleiche Küchengeräte anhand von Portionsgröße, Reinigung und Bedienung.\nUnsere Auswahl: COSORI Airfryer. Mehr auf https://shopsieg.at/",
+      "instagram": "Werbung | Sonntag: Wochenküche planen\nWähle zwei Gerichte für die kommende Woche. Vergleiche Küchengeräte anhand von Portionsgröße, Reinigung und Bedienung.\nCOSORI Airfryer entdecken – Link im Profil zu shopsieg.at.\n#ShopSieg #Küche #Alltagstipps",
+      "pinterest": {
+        "title": "Werbung – Sonntag: Wochenküche planen",
+        "description": "Wähle zwei Gerichte für die kommende Woche. Vergleiche Küchengeräte anhand von Portionsgröße, Reinigung und Bedienung. Entdecke COSORI Airfryer in der ShopSieg-Auswahl.",
+        "destination": "https://shopsieg.at/"
+      },
+      "tiktok": {
+        "caption": "Werbung | Sonntag: Wochenküche planen. Mehr auf shopsieg.at (Profil-Link, sofern verfügbar). #ShopSieg #Küche",
+        "script": [
+          {
+            "seconds": "0–3",
+            "text": "Sonntag: Wochenküche planen"
+          },
+          {
+            "seconds": "3–10",
+            "text": "Wähle zwei Gerichte für die kommende Woche. Vergleiche Küchengeräte anhand von Portionsgröße, Reinigung und Bedienung."
+          },
+          {
+            "seconds": "10–15",
+            "text": "COSORI Airfryer entdecken – shopsieg.at"
+          }
+        ],
+        "visual": "Eigene grafische Karten, keine fremden Produktfotos"
+      },
+      "status": "Entwurf – nicht veröffentlicht"
+    }
+  ]
+}
